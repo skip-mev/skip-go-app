@@ -125,7 +125,7 @@ exports.WHITELABEL_CHAINS = {
   "atomone-1": { chainName: "atomone" },
   "laozi-mainnet": { chainName: "band" },
   "humans_1089-1": { chainName: "humans" },
-  "irishub-1": { chainName: "iris" },
+  "irishub-2": { chainName: "iris" },
   "panacea-3": { chainName: "medibloc" },
   "zetachain_7000-1": { chainName: "zeta" },
   "allora-mainnet-1": { chainName: "allora" },
