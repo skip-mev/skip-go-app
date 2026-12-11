@@ -7,7 +7,6 @@ declare namespace NodeJS {
     readonly HELIUS_API_KEY?: string;
     readonly ALCHEMY_API_KEY?: string;
 
-    readonly NEXT_PUBLIC_EDGE_CONFIG?: string;
     readonly NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID?: string;
     readonly RESEND_API_KEY?: string;
     readonly WALLETCONNECT_VERIFY_KEY?: string;

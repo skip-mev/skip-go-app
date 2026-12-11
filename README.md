@@ -25,10 +25,7 @@ Make sure to set the following environment variables in `.env` file:S
 ```bash
 NEXT_PUBLIC_API_URL="https://api.skip.build"
 WHITELABEL_KEY=           # required
-NEXT_PUBLIC_EDGE_CONFIG=  # required
 ```
-
-To retrieve `NEXT_PUBLIC_EDGE_CONFIG`, visit the [edge config token setup page](https://link.skip.build/skip-go-app-edge-config-token).
 
 Read more on all available environment variables in [`.env.example`](.env.example) file.
 
