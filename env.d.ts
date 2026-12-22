@@ -8,7 +8,6 @@ declare namespace NodeJS {
     readonly ALCHEMY_API_KEY?: string;
 
     readonly NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID?: string;
-    readonly RESEND_API_KEY?: string;
     readonly WALLETCONNECT_VERIFY_KEY?: string;
     readonly WORD_PHRASE_KEY?: string;
     readonly NEXT_PUBLIC_IS_TESTNET?: boolean;
