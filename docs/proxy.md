@@ -215,7 +215,6 @@ Next.js rewrites in `next.config.js` route wildcard paths to the correct handler
 | `/api/rpc/(.*)`                  | `/api/rpc/handler`          |
 | `/api/skip/(.*)`                 | `/api/skip/handler`         |
 | `/api/widget/skip/(.*)`          | `/api/widget/skip/handler`  |
-| `/.well-known/walletconnect.txt` | `/api/walletconnect/verify` |
 
 
 ---

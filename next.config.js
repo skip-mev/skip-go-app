@@ -20,10 +20,6 @@ let nextConfig = {
   productionBrowserSourceMaps: true,
   rewrites: async () => [
     {
-      source: "/.well-known/walletconnect.txt",
-      destination: "/api/walletconnect/verify",
-    },
-    {
       source: "/api/rest/(.*)",
       destination: "/api/rest/handler",
     },
